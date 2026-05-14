@@ -1,1 +1,1 @@
-# mini-mobil-bankac-l-k
+# mini-mobil-bankacilik
